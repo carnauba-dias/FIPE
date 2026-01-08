@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: consultafipe
+
+fipe:
+  base-url: "https://parallelum.com.br/fipe/api/v1"
+  token: "" # opcional, se você criar um token, enviaremos no header
+
+spring:
+  cloud:
+    openfeign:
+      okhttp:
+        enabled: true
+      httpclient:
+        hc5:
+          enabled: false
+        follow-redirects: true
+
